@@ -9,4 +9,4 @@ Here we will teach how to make an Ubuntu Server and install various services lik
 * SSH
 * SAMBA
 ***
-This guide is using Ubuntu Server 20.04 with graphical interface (Remember that you can do it without the desktop environment)
+This guide is using Ubuntu Server 20.04 with desktop environment **ubuntu-desktop** (Remember that you can do it without the desktop environment)
