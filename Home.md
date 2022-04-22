@@ -10,3 +10,11 @@ Here we will teach how to make an Ubuntu Server and install various services lik
 * SAMBA
 ***
 This guide is using Ubuntu Server 20.04 with desktop environment **ubuntu-desktop** (Remember that you can do it without the desktop environment)
+
+To install a minimal GNOME, without a lot of software packages, use:
+
+`sudo apt install gnome-session gnome-terminal`
+
+To install the full GNOME Desktop, use:
+
+`sudo apt install ubuntu-desktop`
