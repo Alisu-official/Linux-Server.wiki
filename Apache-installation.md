@@ -33,3 +33,5 @@ Now, we insert the following information as an example, but edit it as you need 
 
 ![imatge](https://user-images.githubusercontent.com/101892337/166000748-4c6905f7-da8f-402d-9e55-cb0c8b38ff6d.png)
 
+**2.3** Now we do `systemctl restart apache2` and now if we try to access localhost:(port specified) we’ll see the content of the page in question.
+
