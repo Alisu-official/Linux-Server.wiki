@@ -1,4 +1,4 @@
-# MySQL Database Server Service installation
+# MySQL Database Server Service installation using Webmin
 
 1.Install MySQL service in Webmin
 
