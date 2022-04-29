@@ -61,4 +61,4 @@ Now, we will specify the port (we’ll be using port 8001) and specify the docum
 
 ![imatge](https://user-images.githubusercontent.com/101892337/165148717-b5d90aea-acf4-47f3-86c0-ac44dac81e97.png)
 
-**After this we will install MySQL module**
+[**After this we will install MySQL module**](https://github.com/Alisu-official/Linux-Server/wiki/MySQL-Service-Install-using-Webmin)
