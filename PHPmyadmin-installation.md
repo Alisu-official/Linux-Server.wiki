@@ -1,8 +1,12 @@
 # PHPmyadmin installation
 
+***
+
 ### 1. Installing PHPmyadmin
  
 ### 2. Configure PHPmyadmin
+
+***
 
 **1.1** At first we will go to our terminal with sudo and type this command.
 
