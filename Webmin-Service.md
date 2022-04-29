@@ -60,3 +60,5 @@ Now, we will specify the port (we’ll be using port 8001) and specify the docum
 **3.3** Make sure that the following options are set like ours in case you don’t know what you’re doing.
 
 ![imatge](https://user-images.githubusercontent.com/101892337/165148717-b5d90aea-acf4-47f3-86c0-ac44dac81e97.png)
+
+**After this we will install MySQL module**
