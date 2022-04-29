@@ -2,7 +2,7 @@
 Here we will teach how to make an Ubuntu Server and install various services like:
 * [Webmin Service](https://github.com/Alisu-official/Linux-Server/wiki/Webmin-Service)
 * Apache
-* Mysql
+* [Mysql](https://github.com/Alisu-official/Linux-Server/wiki/MySQL-Service-Install-using-Webmin)
 * PHPmyadmin
 * Wordpress
 * FTPS
