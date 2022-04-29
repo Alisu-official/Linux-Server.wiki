@@ -11,7 +11,7 @@ Here we will teach how to make an Ubuntu Server and install various services lik
 ***
 This guide is using Ubuntu Server 20.04 with desktop environment **ubuntu-desktop**
 
-[Dedicated wiki page](https://github.com/Alisu-official/Linux-Server/wiki/Installing-Ubuntu-Server-20.04)
+[Dedicated Github wiki page](https://github.com/Alisu-official/Linux-Server/wiki/Installing-Ubuntu-Server-20.04)
 
 _(Remember that you can do it without the desktop environment)_
 
