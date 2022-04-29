@@ -34,3 +34,13 @@
 
 ![imatge](https://user-images.githubusercontent.com/101892337/165997593-f60f8b06-d443-4d8c-8ab9-6e9ddc522801.png)
 
+**2.4** To change our phpMyAdmin port, we’ll have to edit `/etc/phpmyadmin/config.inc.php`
+
+and add the following line: `$cfg['Servers'][$i]['port'] = '8002';`
+
+![imatge](https://user-images.githubusercontent.com/101892337/165998204-b3e0480d-19d9-426b-aadc-666f490bbb06.png)
+
+**2.5** Finally, when we access phpMyAdmin, we’ll see that the changes have already been applied and can now access through our new port!
+
+![imatge](https://user-images.githubusercontent.com/101892337/165998318-e9b78a98-2732-44b9-8998-98f96dd09c08.png)
+
