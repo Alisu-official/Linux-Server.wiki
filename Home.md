@@ -1,7 +1,7 @@
 # Welcome to the Linux Server Wiki!
 Here we will teach how to make an Ubuntu Server and install various services like:
 * [Webmin Service](https://github.com/Alisu-official/Linux-Server/wiki/Webmin-Service)
-* Apache
+* [Apache](https://github.com/Alisu-official/Linux-Server/wiki/Apache-installation)
 * [Mysql](https://github.com/Alisu-official/Linux-Server/wiki/MySQL-Service-Install-using-Webmin)
 * [PHPmyadmin](https://github.com/Alisu-official/Linux-Server/wiki/PHPmyadmin-installation)
 * Wordpress
