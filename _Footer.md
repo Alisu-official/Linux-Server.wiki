@@ -1,0 +1,1 @@
+[Return home](https://github.com/Alisu-official/Linux-Server/wiki)
