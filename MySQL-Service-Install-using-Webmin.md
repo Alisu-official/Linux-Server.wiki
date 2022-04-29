@@ -1,8 +1,8 @@
 # MySQL Database Server Service installation using Webmin
 
-1.Install MySQL service in Webmin
-
-2.Configure MySQL
+### 1. Install MySQL service in Webmin
+ 
+### 2. Configure MySQL
 
 
 ***
@@ -37,3 +37,5 @@
 Now, restart the service
 
 `sudo /etc/init.d/mysql restart`
+
+After the restart we will have MySQL service installed by webmin.
