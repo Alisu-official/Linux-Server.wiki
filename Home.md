@@ -6,7 +6,7 @@ Here we will teach how to make an Ubuntu Server and install various services lik
 * [PHPmyadmin](https://github.com/Alisu-official/Linux-Server/wiki/PHPmyadmin-installation)
 * [Wordpress](https://github.com/Alisu-official/Linux-Server/wiki/Wordpress-installation)
 * [FTP](https://github.com/Alisu-official/Linux-Server/wiki/FTPS-Installation)
-* SSH
+* [SSH](https://github.com/Alisu-official/Linux-Server/wiki/SSH-installation)
 * SAMBA
 ***
 This guide is using Ubuntu Server 20.04 with desktop environment **ubuntu-desktop**
