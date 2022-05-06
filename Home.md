@@ -7,7 +7,7 @@ Here we will teach how to make an Ubuntu Server and install various services lik
 * [Wordpress](https://github.com/Alisu-official/Linux-Server/wiki/Wordpress-installation)
 * [FTP](https://github.com/Alisu-official/Linux-Server/wiki/FTPS-Installation)
 * [SSH](https://github.com/Alisu-official/Linux-Server/wiki/SSH-installation)
-* SAMBA
+* [SAMBA](https://github.com/Alisu-official/Linux-Server/wiki/Samba-Installation)
 ***
 This guide is using Ubuntu Server 20.04 with desktop environment **ubuntu-desktop**
 
