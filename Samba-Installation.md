@@ -33,5 +33,20 @@
 
 ![imatge](https://user-images.githubusercontent.com/101892337/167192980-c4839a0c-9a62-4e4a-a04a-e573067889a0.png)
 
-![imatge](https://user-images.githubusercontent.com/101892337/167193035-c35964aa-970f-4c4e-b915-fad74ce3b426.png)
+**2.6** Making a new folder to an specific user with specific permissions
+
+![imatge](https://user-images.githubusercontent.com/101892337/167195003-e3be0aaf-4b9c-4cd7-a7b7-c421ee94406f.png)
+
+**2.7** We’ll now create as many folders and users as we need. We’ll create 3.
+
+![imatge](https://user-images.githubusercontent.com/101892337/167195127-dfed1ea5-233b-40f9-b9a9-9bde5508d79c.png)
+
+**2.8** We’ll assign permissions and modify our configuration file as needed. Here’s an example of ours:
+
+![imatge](https://user-images.githubusercontent.com/101892337/167195223-16c72185-f999-4cb8-bf8a-177853a3da21.png)
+
+Depending on the permissions we assign to our directories, most of this configuration CAN be skipped, but it’s always a good idea to make sure things will in fact go as planned, so just to make sure, experiment with these settings and try to make it as fail proof as possible.
+
+
+
 
