@@ -5,7 +5,7 @@
 
 ### 2. Configure Samba
 ***
-**1.1**Installing samba using `apt-get install samba samba-common python-glade2 system-config-samba`
+**1.1** Installing samba using `apt-get install samba samba-common python-glade2 system-config-samba`
 
 ![imatge](https://user-images.githubusercontent.com/101892337/167191871-fe8b3834-2881-4a23-ac9b-43b443430444.png)
 
