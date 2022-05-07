@@ -1,9 +1,9 @@
 # Webmin Service installation
-
-1. Webmin Installation 
-2. Access to Webmin
-3. Webmin Modules
-
+***
+### 1. Webmin Installation 
+### 2. Access to Webmin
+### 3. Webmin Modules
+***
 **1. Webmin installation**
 To install webmin we will frist go to the website were the installer is hosted.
 
